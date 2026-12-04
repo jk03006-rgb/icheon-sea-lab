@@ -1,5 +1,5 @@
 # 바다 실험실 · 화면 파일 위치(구글 드라이브, 링크 공개)
 # 새 버전을 올릴 때 아래 ID만 바꾸면 자동으로 다시 배포돼요.
 OG_ID=1QMmBceLMXqxmKbswuYIn4pRZzr2dqZAt
-INDEX_ID=1Ek5OuHiX81w-oBTHMynnUcgJFdMPLopd
-FIGS_ID=1_h8Ag4laX4ORpuLy1Q27SOOr1Sy-45Wt
+INDEX_ID=1cydqi9O_Uz39VmdYXBzx5KtbPzoPKGRl
+FIGS_ID=1FY2-bKbGrOiWBzkxE6JF0dr7_Jsr-y5z
